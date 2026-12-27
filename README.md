@@ -1,4 +1,4 @@
-# Ellen Rubenstein Law website
+# Ellen Rubenstein Law website, version 2
 
 Simple HTML and CSS. No npm, React, modules, scripts or build step: edit a file, save it, and open `site/index.html` in a browser to see it.
 Only the `site` folder gets published.
@@ -10,7 +10,7 @@ Only the `site` folder gets published.
 | `index.html`, `surrogacy.html`, `donation.html`, `about.html`, `contact.html` | The five pages |
 | `styles.css` | Colors, type and layout for every page |
 | `images/` | Photos. The stock ones are in color here; `styles.css` shows them in black and white |
-| `fonts/` | Cormorant Garamond and Figtree, served from the site itself, with their licenses |
+| `fonts/` | Cormorant Garamond, the only font, served from the site itself, with its license |
 | `_redirects`, `_headers` | Cloudflare Pages settings: the old /home address, and keeping the review address out of search |
 
 The header, footer and disclaimer are repeated in every page. Change them in all five.
@@ -21,6 +21,7 @@ The header, footer and disclaimer are repeated in every page. Change them in all
 | --- | --- |
 | `ellen-rubenstein.jpg` | Portrait from ellenrubensteinlaw.com. The file name there credits Agape House Studio |
 | `bluebonnets.jpg` | Carol M. Highsmith, Library of Congress (LCCN 2014632953). Cropped and lightened |
+| `family-beach.jpg` | Natalya Zaritskaya, [Unsplash](https://unsplash.com/photos/man-woman-and-child-holding-hands-on-seashore-SIOdjcYotms) |
 | `family-field.jpg` | Jessica Rockowitz, [Unsplash](https://unsplash.com/photos/woman-holding-man-and-toddler-hands-during-daytime-5NLCaz2wJXE) |
 | `holding-newborn.jpg` | Olivia Anne Snyder, [Unsplash](https://unsplash.com/photos/father-holding-his-newborn-baby-gently-Bmb4OVNozOs) |
 | `kissing-newborn.jpg` | Jonathan Borba, [Unsplash](https://unsplash.com/photos/woman-in-white-button-up-shirt--W1-1nSZJw8) |
@@ -28,6 +29,8 @@ The header, footer and disclaimer are repeated in every page. Change them in all
 | `parent-and-baby.jpg` | Jonathan Borba, [Unsplash](https://unsplash.com/photos/smiling-woman-carrying-baby-RWgE9_lKj_Y) |
 | `parents-newborn.jpg` | Kelly Sikkema, [Unsplash](https://unsplash.com/photos/a-man-and-woman-holding-a-baby-in-their-arms-genZFP4itVc) |
 | `yawning-baby.jpg` | Jonathan Borba, [Unsplash](https://unsplash.com/photos/woman-in-white-shirt-carrying-girl-in-blue-shirt-8C_IaqAujwM) |
+
+Not on any page now: `family-field.jpg`, `parents-newborn.jpg` and `yawning-baby.jpg`. They can be deleted from `images/`.
 
 Unsplash's license allows free commercial use without credit. It says nothing about consent from the people pictured.
 
