@@ -21,6 +21,7 @@ The header, footer and disclaimer are repeated in every page. Change them in all
 | Photo | Source |
 | --- | --- |
 | `ellen-rubenstein.jpg` | Portrait from ellenrubensteinlaw.com. The file name there credits Agape House Studio |
+| `share-portrait.jpg` | The same portrait, shaped for link previews in texts and social media. Set by the `og:image` line in each page |
 | `bluebonnets.jpg` | Carol M. Highsmith, Library of Congress (LCCN 2014632953). Cropped and lightened |
 | `family-beach.jpg` | Natalya Zaritskaya, [Unsplash](https://unsplash.com/photos/man-woman-and-child-holding-hands-on-seashore-SIOdjcYotms) |
 | `holding-newborn.jpg` | Olivia Anne Snyder, [Unsplash](https://unsplash.com/photos/father-holding-his-newborn-baby-gently-Bmb4OVNozOs) |
