@@ -34,15 +34,9 @@ Unsplash's license allows free commercial use without credit. It says nothing ab
 
 Save the new one in `images/`, then change the `src` and the `alt` description on that line of the page. It is cropped to the shape in its class name. About 1200 pixels wide is enough.
 
-## Connecting the form
+## The contact form
 
-In `contact.html`, once the form service (Formspree) is set up:
-
-1. Change `method="dialog"` to `method="post"` and add the form's `action` address.
-2. Remove the "Preview only" notice and the "Captcha" box.
-3. Send a test request and confirm the captcha appears and the message reaches Ellen.
-
-Passwords and secret keys never go in these files.
+`contact.html` sends requests to Formspree (form `maejvwqz`), which emails them to the address on that account. The captcha is switched on in Formspree, under the form's Settings. Passwords and secret keys never go in these files.
 
 ## Before launch
 
